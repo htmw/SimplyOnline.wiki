@@ -1,16 +1,14 @@
 # SimplyOnline - Pace University Capstone Project
 
-***
+---
 
 ## Project Description:
 
-- The "SimplyOnline" web application aims to simplify the process of online classes.
-- This application enables lecturers to connect with students online and simplifies the attendance tracking using facial recognition technology.
-- Attendance can be automatically marked when the lecturer chooses to do so, which is particularly useful in large classes.
+Simply Online is a web application that allows lecturers to create virtual rooms and conduct online classes. In addition, Simply Online offers a hassle-free attendance management system, where attendance will be marked by using facial recognition technology, eliminating the need for manual tracking.
 
-[View Project Description as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/project-description.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/project-description.docx">Download Project Description as Word Document</a>
+[View Project Description as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Project_description.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Project_description.docx">Download Project Description as Word Document</a>
 
-***
+---
 
 ## Team Members:
 
@@ -28,19 +26,17 @@
   
 </table>
 
-***
+---
 
 ## Project Design
-
 
 Front end of simply online is implemented using React.
 WebRTC technology is used to add the video communication capabilities.
 Backend is implemented using Node.js and database system we used is MySQL
-***
+
+---
 
 ### Languages and Tools
-
-
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg" title="FileZilla" alt="FileZilla" width="120" height="120"/>&nbsp;
@@ -55,13 +51,14 @@ Backend is implemented using Node.js and database system we used is MySQL
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
 
-          
-***
+---
 
 ## CS691 - Spring 2023 Deliverables
 
-1.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/Presentation%201.pdf)
-<br /> 2. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/Presentation%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/abwkJ2yXV1o)
+   <br />
+   1a.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pdf)
+   <br /> 1b. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
@@ -69,11 +66,10 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Retrospectives
 
-1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/retrospective.pdf)
+1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/Team-agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/Team-agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.docx">Download Team Working Agreement as Word Document</a>
 
-***
-
+---
