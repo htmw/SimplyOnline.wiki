@@ -66,11 +66,11 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 2
 
-2a. [Link to Deliverable 1 Presentation Video on youtube](https://youtu.be/abwkJ2yXV1o)
+2a. [Link to Deliverable 2 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
 <br />
-2b.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
+2b.[ View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
 <br />
-<a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br/>
 2c. [Prototype a link to Figma](https://www.figma.com/file/nO4KTkm7PkXJapba92cO4A/Untitled?node-id=8-28&t=aZOrWoZCOdQcSvKS-0)
 <br/>
@@ -100,6 +100,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 1. [Persona-1](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/persona-1.png)
 2. [Persona-2](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/persona-2.png)
+3. [Persona-3](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/persona-3.png)
 
 ## User Stories
 
@@ -108,3 +109,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 ## Acceptance Criteria
 
 [Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/Acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/Acceptance_criteria.xlsx)
+
+## Application test cases
+
+[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/testcases.xlsx)
