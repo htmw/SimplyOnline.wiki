@@ -14,14 +14,14 @@ Simply Online is a web application that allows lecturers to create virtual rooms
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/73921696?v=4" width="250"><br />Ajay Kumar Cholker (<a href="mailto:ac41262@pace.edu">ac41262@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/124121030?v=4" width="250"><br />Amarendar Reddy Namburi (<a href="mailto:an42541n@pace.edu">an42541n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/121325743?v=4" width="250"><br />Pruthvi Raj Reddy Mantri (<a href="mailto:pm13342@pace.edu">pm13342@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/73921696?v=4" width="250" border="2px"><br />Ajay Kumar Cholker (<a href="mailto:ac41262@pace.edu">ac41262@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/124121030?v=4" width="250" border="2px"><br />Amarendar Reddy Namburi (<a href="mailto:an42541n@pace.edu">an42541n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/121325743?v=4" width="250" border="2px"><br />Pruthvi Raj Reddy Mantri (<a href="mailto:pm13342@pace.edu">pm13342@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/124121279?v=4" width="250"><br />Ravi Teja Reddy Seelam (<a href="mailto:rs53178n@pace.edu">rs53178n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/124184825?v=4" width="250"><br />Sreeja Reddy Dashireddy (<a href="mailto:sd47869n@pace.edu">sd47869n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/104174802?v=4" width="250"><br />Mounik Varakuti (<a href="mailto:mv28846n@pace.edu">mv28846n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/124121279?v=4" width="250" border="2px"><br />Ravi Teja Reddy Seelam (<a href="mailto:rs53178n@pace.edu">rs53178n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/124184825?v=4" width="250" border="2px"><br />Sreeja Reddy Dashireddy (<a href="mailto:sd47869n@pace.edu">sd47869n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://avatars.githubusercontent.com/u/104174802?v=4" width="250" border="2px"><br />Mounik Varakuti (<a href="mailto:mv28846n@pace.edu">mv28846n@pace.edu</a>)</td>
   </tr>
   
 </table>
@@ -38,38 +38,73 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Languages and Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg" title="FileZilla" alt="FileZilla" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" title="git" alt="git" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-plain-wordmark.svg" title="Jira" alt="Jira" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg" title="NodeJS" alt="NodeJS" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original-wordmark.svg" title="PyCharm" alt="PyCharm" width="120" height="120"/>&nbsp;
-<img src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg" title="Postman" alt="Postman" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain.svg" title="FileZilla" alt="FileZilla" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" title="git" alt="git" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-plain-wordmark.svg" title="Jira" alt="Jira" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg" title="NodeJS" alt="NodeJS" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original-wordmark.svg" title="PyCharm" alt="PyCharm" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg" title="Postman" alt="Postman" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="120" height="120" border="1px"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="120" height="120" border="1px"/>&nbsp;
 
 ---
 
-## CS691 - Spring 2023 Deliverables
+# CS691 - Spring 2023 Deliverables
 
-1. [Watch Deliverable 1 Presentation Video](https://youtu.be/abwkJ2yXV1o)
-   <br />
-   1a.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pdf)
-   <br /> 1b. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+## Presentations (Sprint Reviews)
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint 1
+
+1a. [Link to Deliverable 1 Presentation Video on youtube](https://youtu.be/abwkJ2yXV1o)
+<br />
+1a.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pdf)
+<br /> 1b. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
+### Sprint 2
+
+2a. [Link to Deliverable 1 Presentation Video on youtube](https://youtu.be/abwkJ2yXV1o)
+<br />
+2b.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
+<br />
+<a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br/>
+2c. [Prototype a link to Figma](https://www.figma.com/file/nO4KTkm7PkXJapba92cO4A/Untitled?node-id=8-28&t=aZOrWoZCOdQcSvKS-0)
+<br/>
+2d. [Demo](https://simplyonline.netlify.app/)
+
+## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
 
-### Retrospectives
+## Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
+2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
 
-### Team Working Agreement
+## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.docx">Download Team Working Agreement as Word Document</a>
 
----
+## Architecture Diagram
+
+[Conceptual Architecture Diagram](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Architecture-diagram.png) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Sequence-diagram.png">Sequence Diagram</a>
+
+# Additional Project Artifacts
+
+## Personas
+
+1. [Persona-1](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/persona-1.png)
+2. [Persona-2](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/persona-2.png)
+
+## User Stories
+
+[User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/User_stories.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/user_stories.xlsx">User Stories as Excel Document</a>
+
+## Acceptance Criteria
+
+[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/Acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/Acceptance_criteria.xlsx)
