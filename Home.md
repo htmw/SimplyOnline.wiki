@@ -81,7 +81,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 2a. [Link to Deliverable 2 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
 <br />
-2b. [Download Deliverable 2 Presentation Video](https://youtu.be/zvNtumpSOUA)
+2b. [Download Deliverable 2 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtZxOgGMO9x9pcVCg?e=Wzjsa0)
 <br />
 2c.[ View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
 <br />
@@ -93,9 +93,9 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 3
 
-3a. [Link to Deliverable 3 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
+3a. [Link to Deliverable 3 Presentation Video on youtube](https://www.youtube.com/watch?v=FPVXnbLKrTE&ab_channel=AmarendraReddyNamburi)
 <br />
-3b. [Download Deliverable 3 Presentation Video](https://youtu.be/zvNtumpSOUA)
+3b. [Download Deliverable 3 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtYYYWPb2WIFOiHwQ?e=keOab2)
 <br />
 3c.[ View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pdf)
 <br />
