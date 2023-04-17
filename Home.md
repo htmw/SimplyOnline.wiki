@@ -103,6 +103,11 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br/>
 3e. [Demo video-2 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi)
 
+# Project Source code
+
+1. [Front end(UI)](https://github.com/htmw/SimplyOnline/tree/main/client)
+2. [Face recognition](https://github.com/htmw/SimplyOnline/tree/main/face-recognition)
+
 ## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
