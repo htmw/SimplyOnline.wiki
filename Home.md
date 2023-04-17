@@ -59,8 +59,8 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### SimplyOnline Technical paper
 
-1. [View Technical Paper as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png) <br/>
-2. [Download Technical Paper as Word Document](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
+1. [View Technical Paper as PDF]() <br/>
+2. [Download Technical Paper as Word Document]()
 
 # Project demo
 
