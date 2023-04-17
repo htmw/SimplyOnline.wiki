@@ -53,6 +53,19 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ---
 
+# SimplyOnline Final Articrafts
+
+## Application Manuals
+
+### SimplyOnline Technical paper
+
+1. [View Technical Paper as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png) <br/>
+2. [Download Technical Paper as Word Document](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
+
+# Project demo
+
+[SimplyOnline 💻](https://simplyonline.netlify.app/)
+
 # CS691 - Spring 2023 Deliverables
 
 ## Presentations (Sprint Reviews)
@@ -68,23 +81,39 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 2a. [Link to Deliverable 2 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
 <br />
-2b.[ View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
+2b. [Download Deliverable 2 Presentation Video](https://youtu.be/zvNtumpSOUA)
 <br />
-<a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+2c.[ View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
+<br />
+2d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br/>
-2c. [Prototype a link to Figma](https://www.figma.com/file/nO4KTkm7PkXJapba92cO4A/Untitled?node-id=8-28&t=aZOrWoZCOdQcSvKS-0)
+2e. [Prototype a link to Figma 🖥️](https://www.figma.com/file/nO4KTkm7PkXJapba92cO4A/Untitled?node-id=8-28&t=aZOrWoZCOdQcSvKS-0)
 <br/>
-2d. [Demo](https://simplyonline.netlify.app/)
+2f. [Demo video-1 📽️](https://www.youtube.com/watch?v=nAsezZP9e08&ab_channel=AmarendraReddyNamburi)
+
+### Sprint 3
+
+3a. [Link to Deliverable 3 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
+<br />
+3b. [Download Deliverable 3 Presentation Video](https://youtu.be/zvNtumpSOUA)
+<br />
+3c.[ View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pdf)
+<br />
+3d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br/>
+3e. [Demo video-2 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi)
 
 ## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
 
 ## Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
 2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
+3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
 
 ## Team Working Agreement
 
@@ -104,12 +133,12 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## User Stories
 
-[User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/User_stories.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/user_stories.xlsx">User Stories as Excel Document</a>
+[User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/user-stories.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/user-stories.xlsx">User Stories as Excel Document</a>
 
 ## Acceptance Criteria
 
-[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/Acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/Acceptance_criteria.xlsx)
+[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Acceptance-criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Acceptance-criteria.xlsx)
 
 ## Application test cases
 
-[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/testcases.xlsx)
+[Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/test-cases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/test-cases.xlsx)
