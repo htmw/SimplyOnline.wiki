@@ -55,16 +55,30 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 # SimplyOnline Final Articrafts
 
+## Final MVP Demo
+
+1. [Watch MVP Demo Video]() <br/>
+2. [Download MVP Demo Video]()
+
 ## Application Manuals
+
+### Deployment Manual
+
+[View Deployment Manual](https://github.com/htmw/SimplyOnline/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/deployment_documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/deployment_documentation.docx">Download Deployment Manual as Word Document</a>
+
+### API Documentation
+
+[View API Documentation](https://github.com/htmw/SimplyOnline/blob/main/apiDocumentation.md) | [View API Documentation as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/API_documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/API_documentation.docx">Download API Documentation as Word Document</a>
 
 ### SimplyOnline Technical paper
 
-1. [View Technical Paper as PDF]() <br/>
-2. [Download Technical Paper as Word Document]()
+[View Technical Paper as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/SimplyOnline_Technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/SimplyOnline/blob/main/documents/SimplyOnline_Technical_paper.docx)
 
 # Project demo
 
-[SimplyOnline 💻](https://simplyonline.netlify.app/)
+- [SimplyOnline 💻](https://simplyonline.netlify.app/)
+
+---
 
 # CS691 - Spring 2023 Deliverables
 
@@ -103,22 +117,37 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br/>
 3e. [Demo video-2 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi)
 
+### Sprint 4
+
+4a. [Link to Deliverable 4 Presentation Video on youtube](https://www.youtube.com/watch?v=FPVXnbLKrTE&ab_channel=AmarendraReddyNamburi)
+<br />
+4b. [Download Deliverable 4 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtYYYWPb2WIFOiHwQ?e=keOab2)
+<br />
+4c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pdf)
+<br />
+4d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br/>
+4e. [Demo video-3 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi)
+
 # Project Source code
 
-1. [Front end(UI)](https://github.com/htmw/SimplyOnline/tree/main/client)
-2. [Face recognition](https://github.com/htmw/SimplyOnline/tree/main/face-recognition)
+1. [Backend(server)](https://github.com/htmw/SimplyOnline/tree/main/backend)
+2. [Front end(UI)](https://github.com/htmw/SimplyOnline/tree/main/client)
+3. [Face recognition](https://github.com/htmw/SimplyOnline/tree/main/face-recognition)
 
 ## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
 3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
+4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/Burndown-chart.pdf)
 
 ## Retrospectives
 
 1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
 2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
 3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
+4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-4_Retrospective.pdf)
 
 ## Team Working Agreement
 
