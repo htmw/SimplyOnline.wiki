@@ -57,8 +57,8 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## Final MVP Demo
 
-1. [Watch MVP Demo Video]() <br/>
-2. [Download MVP Demo Video]()
+1. [Watch MVP Demo Video](https://youtu.be/iP-q_YyqgfU) <br/>
+2. [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-3.mp4)
 
 ## Application Manuals
 
