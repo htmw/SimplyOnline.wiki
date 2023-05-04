@@ -123,11 +123,11 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br />
 4b. [Download Deliverable 4 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtYYYWPb2WIFOiHwQ?e=keOab2)
 <br />
-4c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pdf)
+4c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Deliverable_4.pdf)
 <br />
-4d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+4d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Deliverable_4.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/>
-4e. [Demo video-3 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi)
+4e. [Demo video-3 📽️](https://youtu.be/iP-q_YyqgfU)
 
 # Project Source code
 
@@ -147,7 +147,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
 2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
 3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
-4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-4_Retrospective.pdf)
+4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
 
 ## Team Working Agreement
 
