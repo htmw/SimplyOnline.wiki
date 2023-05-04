@@ -119,9 +119,9 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 4
 
-4a. [Link to Deliverable 4 Presentation Video on youtube](https://www.youtube.com/watch?v=FPVXnbLKrTE&ab_channel=AmarendraReddyNamburi)
+4a. [Link to Deliverable 4 Presentation Video on youtube](https://youtu.be/Qy7qREGduZk)
 <br />
-4b. [Download Deliverable 4 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtYYYWPb2WIFOiHwQ?e=keOab2)
+4b. [Download Deliverable 4 Presentation Video](https://drive.google.com/file/d/1rhZbiN39yLast8JhQ8YYSnB2v-L0v_aS/view?usp=sharing)
 <br />
 4c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Deliverable_4.pdf)
 <br />
