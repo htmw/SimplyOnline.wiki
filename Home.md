@@ -140,7 +140,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
 3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
-4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/Burndown-chart.pdf)
+4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
 
 ## Retrospectives
 
