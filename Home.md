@@ -161,7 +161,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
 3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
 4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
-5. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
+5. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/retrospective-5.pdf)
 
 ## Team Working Agreement
 
