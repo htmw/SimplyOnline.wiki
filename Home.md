@@ -185,7 +185,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## Acceptance Criteria
 
-[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Acceptance-criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Acceptance-criteria.xlsx)
+[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/acceptance-criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Acceptance-criteria.xlsx)
 
 ## Application test cases
 
