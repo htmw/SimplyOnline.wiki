@@ -129,6 +129,18 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br/>
 4e. [Demo video-3 📽️](https://youtu.be/iP-q_YyqgfU)
 
+### Sprint 5
+
+5a. [Link to Deliverable 4 Presentation Video on youtube](https://youtu.be/Qy7qREGduZk)
+<br />
+5b. [Download Deliverable 4 Presentation Video](https://drive.google.com/file/d/1rhZbiN39yLast8JhQ8YYSnB2v-L0v_aS/view?usp=sharing)
+<br />
+5c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pdf)
+<br />
+5d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br/>
+5e. [Demo video-3 📽️](https://youtu.be/iP-q_YyqgfU)
+
 # Project Source code
 
 1. [Backend(server)](https://github.com/htmw/SimplyOnline/tree/main/backend)
@@ -141,6 +153,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
 3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
 4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
+5. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
 
 ## Retrospectives
 
@@ -148,6 +161,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
 3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
 4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
+5. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
 
 ## Team Working Agreement
 
@@ -155,7 +169,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Architecture-diagram.png) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Sequence-diagram.png">Sequence Diagram</a>
+[Conceptual Architecture Diagram](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Architecture-diagram.png) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/Sequence%20diagram.pdf">Sequence Diagram</a>
 
 # Additional Project Artifacts
 
