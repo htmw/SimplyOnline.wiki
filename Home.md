@@ -139,7 +139,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br />
 5d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/>
-5e. [Demo video-3 📽️](https://youtu.be/iP-q_YyqgfU)
+5e. [Demo video-3 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
 
 # Project Source code
 
@@ -189,4 +189,4 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## Application test cases
 
-[Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/test-cases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/test-cases.xlsx)
+[Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/test-cases.xlsx)
