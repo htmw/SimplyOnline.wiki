@@ -131,13 +131,13 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 5
 
-5a. [Link to Deliverable 4 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
+5a. [Link to Deliverable 5 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
 <br />
-5b. [Download Deliverable 4 Presentation Video](https://drive.google.com/file/d/11BmbEAGPYCluwuiCB5OrTwISnc8Ots2t/view?usp=sharing)
+5b. [Download Deliverable 5 Presentation Video](https://drive.google.com/file/d/11BmbEAGPYCluwuiCB5OrTwISnc8Ots2t/view?usp=sharing)
 <br />
-5c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pdf)
+5c.[ View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pdf)
 <br />
-5d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+5d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 <br/>
 5e. [Demo video-3 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
 
