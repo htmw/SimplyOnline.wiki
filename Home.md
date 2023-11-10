@@ -143,9 +143,9 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 6
 
-6a. [Link to Deliverable 6 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
+6a. [Link to Deliverable 6 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
 <br />
-6b. [Download Deliverable 6 Presentation Video](https://drive.google.com/file/d/11BmbEAGPYCluwuiCB5OrTwISnc8Ots2t/view?usp=sharing)
+6b. [Download Deliverable 6 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/Demo-Sprint_6.mp4)
 <br />
 6c.[ View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pdf)
 <br />
