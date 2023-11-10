@@ -76,7 +76,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 # Project demo
 
-- [SimplyOnline 💻](https://simplyonline.netlify.app/)
+- [SimplyOnline 💻](https://simplyonline.tech/login)
 
 ---
 
@@ -141,6 +141,18 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br/>
 5e. [Demo video-3 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
 
+### Sprint 6
+
+6a. [Link to Deliverable 6 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
+<br />
+6b. [Download Deliverable 6 Presentation Video](https://drive.google.com/file/d/11BmbEAGPYCluwuiCB5OrTwISnc8Ots2t/view?usp=sharing)
+<br />
+6c.[ View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pdf)
+<br />
+6d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
+<br/>
+6e. [Demo video-4 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
+
 # Project Source code
 
 1. [Backend(server)](https://github.com/htmw/SimplyOnline/tree/main/backend)
@@ -153,7 +165,8 @@ Backend is implemented using Node.js and database system we used is MySQL
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
 3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
 4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
-5. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
+5. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Sprint-burndown-chart.pdf)
+6. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
 
 ## Retrospectives
 
@@ -162,6 +175,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
 4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
 5. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/retrospective-5.pdf)
+6. [Sprint 6 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
 
 ## Team Working Agreement
 
@@ -181,11 +195,11 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## User Stories
 
-[User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/user-stories.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/user-stories.xlsx">User Stories as Excel Document</a>
+[User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_userstories_6..pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/userstories_sprint-6.xlsx">User Stories as Excel Document</a>
 
 ## Acceptance Criteria
 
-[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/acceptance-criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/acceptance-criteria.xlsx)
+[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/acceptance-criteria.xlsx)
 
 ## Application test cases
 
