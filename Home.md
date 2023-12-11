@@ -4,10 +4,16 @@
 
 ## Project Description:
 
-Simply Online is a web application that allows lecturers to create virtual rooms and conduct online classes. In addition, Simply Online offers a hassle-free attendance management system, where attendance will be marked by using facial recognition technology, eliminating the need for manual tracking.
-
 [View Project Description as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Project_description.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Project_description.docx">Download Project Description as Word Document</a>
 
+"Simply Online" is a web application that allows lecturers to create virtual rooms and conduct online classes. In addition, Simply Online offers a hassle-free attendance management system, where attendance will be marked by using facial recognition technology, eliminating the need for manual tracking.
+
+## Key Features:
+- 🏫 **Virtual Room Creation:** Simply Online enables lecturers to effortlessly set up virtual classrooms for online teaching.
+- 📷 **Facial Recognition Attendance:** The platform offers a hassle-free attendance management system, utilizing facial recognition technology to automate the attendance tracking process.
+- 🖥️ **User-Friendly Interface:** With an intuitive design, Simply Online ensures a smooth experience for both lecturers and students, promoting easy navigation and accessibility.
+- ⏰ **Time Efficiency:** Lecturers benefit from time savings as the system automates attendance through facial recognition, allowing them to focus more on the actual class content.
+- 🌐 **Anywhere Access:** Being a web application, Simply Online provides the flexibility of access from any location with an internet connection, enhancing the convenience of virtual teaching and learning.
 ---
 
 ## Team Members:
@@ -34,6 +40,26 @@ Front end of simply online is implemented using React.
 WebRTC technology is used to add the video communication capabilities.
 Backend is implemented using Node.js and database system we used is MySQL
 
+### Front-End Design
+
+The front-end of the Simplyonline web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
+
+
+* 💻 **User Interface:** The user interface is designed to be intuitive and user-friendly, with clear and concise layouts and color schemes.
+* 🧭 **Navigation:** The navigation system is designed to provide easy access to all the features of the application, with clearly labeled menus and icons.
+* 🧾 **Forms and Input Fields:** The forms and input fields are designed to be easy to use, with clear instructions and error messages.
+Interactive Elements: The interactive elements, such as buttons and links, are designed to provide a responsive and smooth user experience.
+
+### Back-End Design
+
+The back-end of the Simplyonline web application is designed using GOLang, a popular framework for building scalable and performant applications. The back-end design includes the following components:
+
+
+* **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
+* **Database Access:** The back-end interacts with the MySQL database system to store and retrieve data.
+* **Server:** The server component of the back-end is implemented in docker, a high-performance containerization tool designed for building scalable and efficient applications.
+
+
 ---
 
 ### Languages and Tools
@@ -53,32 +79,38 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ---
 
-# SimplyOnline Final Articrafts
+## SimplyOnline Application Final Articrafts
 
-## Final MVP Demo
+### Final MVP Demo
 
-1. [Watch MVP Demo Video](https://youtu.be/iP-q_YyqgfU) <br/>
-2. [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-3.mp4)
+1. 📺 [Watch MVP Demo Video](https://youtu.be/iP-q_YyqgfU) <br/>
+2. 🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-3.mp4)
 
 ## Application Manuals
 
 ### Deployment Manual
 
-[View Deployment Manual](https://github.com/htmw/SimplyOnline/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/deployment_documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/deployment_documentation.docx">Download Deployment Manual as Word Document</a>
+📝 [View Deployment Manual](https://github.com/htmw/SimplyOnline/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/deployment_documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/deployment_documentation.docx">Download Deployment Manual as Word Document</a>
 
 ### API Documentation
 
-[View API Documentation](https://github.com/htmw/SimplyOnline/blob/main/apiDocumentation.md) | [View API Documentation as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/API_documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/API_documentation.docx">Download API Documentation as Word Document</a>
+📝 [View API Documentation](https://github.com/htmw/SimplyOnline/blob/main/apiDocumentation.md) | [View API Documentation as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/API_documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/API_documentation.docx">Download API Documentation as Word Document</a>
 
 ### SimplyOnline Technical paper
 
-[View Technical Paper as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/SimplyOnline_Technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/SimplyOnline/blob/main/documents/SimplyOnline_Technical_paper.docx)
+📝 [View Technical Paper as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/SimplyOnline_Technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/SimplyOnline/blob/main/documents/SimplyOnline_Technical_paper.docx)
 
 # Project demo
 
-- [SimplyOnline 💻](https://simplyonline.tech/login)
+
+**We are thrilled to introduce you to SimplyOnline.tech, a cutting-edge platform designed to elevate your online teaching experience. Discover seamless virtual classrooms and a hassle-free attendance management system, powered by facial recognition technology.**
+
+- 📲 [SimplyOnline](https://simplyonline.tech/login)
+
+- Ready to elevate your online teaching? [Sign up now](https://simplyonline.tech/login) and create your virtual classroom!
 
 ---
+
 
 # CS691 - Spring 2023 Deliverables
 
@@ -86,14 +118,14 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 1
 
-1a. [Link to Deliverable 1 Presentation Video on youtube](https://youtu.be/abwkJ2yXV1o)
+1a. 🎥 [Link to Deliverable 1 Presentation Video on youtube](https://youtu.be/abwkJ2yXV1o)
 <br />
 1a.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pdf)
 <br /> 1b. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ### Sprint 2
 
-2a. [Link to Deliverable 2 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
+2a. 🎥 [Link to Deliverable 2 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
 <br />
 2b. [Download Deliverable 2 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtZxOgGMO9x9pcVCg?e=Wzjsa0)
 <br />
@@ -107,7 +139,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 3
 
-3a. [Link to Deliverable 3 Presentation Video on youtube](https://www.youtube.com/watch?v=FPVXnbLKrTE&ab_channel=AmarendraReddyNamburi)
+3a. 🎥 [Link to Deliverable 3 Presentation Video on youtube](https://www.youtube.com/watch?v=FPVXnbLKrTE&ab_channel=AmarendraReddyNamburi)
 <br />
 3b. [Download Deliverable 3 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtYYYWPb2WIFOiHwQ?e=keOab2)
 <br />
@@ -119,7 +151,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 4
 
-4a. [Link to Deliverable 4 Presentation Video on youtube](https://youtu.be/Qy7qREGduZk)
+4a. 🎥 [Link to Deliverable 4 Presentation Video on youtube](https://youtu.be/Qy7qREGduZk)
 <br />
 4b. [Download Deliverable 4 Presentation Video](https://drive.google.com/file/d/1rhZbiN39yLast8JhQ8YYSnB2v-L0v_aS/view?usp=sharing)
 <br />
@@ -129,9 +161,30 @@ Backend is implemented using Node.js and database system we used is MySQL
 <br/>
 4e. [Demo video-3 📽️](https://youtu.be/iP-q_YyqgfU)
 
+## Sprint Burndown Charts and Completed Tasks
+
+1. 📈 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
+2. 📈 [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
+3. 📈 [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
+4. 📈 [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
+  
+
+## Retrospectives
+
+1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
+2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
+3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
+4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
+   
+
+---
+# CS692 - Fall 2023 Deliverables
+
+## Presentations (Sprint Reviews)
+
 ### Sprint 5
 
-5a. [Link to Deliverable 5 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
+5a. 🎥 [Link to Deliverable 5 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
 <br />
 5b. [Download Deliverable 5 Presentation Video](https://drive.google.com/file/d/11BmbEAGPYCluwuiCB5OrTwISnc8Ots2t/view?usp=sharing)
 <br />
@@ -143,7 +196,7 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ### Sprint 6
 
-6a. [Link to Deliverable 6 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
+6a. 🎥 [Link to Deliverable 6 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
 <br />
 6b. [Download Deliverable 6 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/Demo-Sprint_6.mp4)
 <br />
@@ -161,21 +214,13 @@ Backend is implemented using Node.js and database system we used is MySQL
 
 ## Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/sprint-1-burndown.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/burndown_chart.pdf)
-3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/Burndown-chart.pdf)
-4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Sprint-burndown-chart.pdf)
-5. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Sprint-burndown-chart.pdf)
-6. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
+1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Sprint-burndown-chart.pdf)
+2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
 
 ## Retrospectives
 
-1. [Sprint 1 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Sprint1_Retrospective.pdf)
-2. [Sprint 2 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_sprint-2_Retrospective.pdf)
-3. [Sprint 3 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_sprint-3_Retrospective.pdf)
-4. [Sprint 4 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_sprint-4_Retrospective.pdf)
-5. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/retrospective-5.pdf)
-6. [Sprint 6 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
+1. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/retrospective-5.pdf)
+2. [Sprint 6 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
 
 ## Team Working Agreement
 
