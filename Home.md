@@ -269,7 +269,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 ## Acceptance Criteria
 
-🧾 [Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/Acceptance_criteria.xlsx)
+🧾 [Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Acceptance_criteria_final.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Acceptance_criteria_final.xlsx)
 
 ## Application test cases
 
