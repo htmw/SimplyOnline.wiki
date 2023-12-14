@@ -83,9 +83,8 @@ The back-end of the Simplyonline web application is designed using GOLang, a pop
 
 ### Final MVP Demo
 
-1. 📺 [Watch MVP Demo Video](https://youtu.be/iP-q_YyqgfU) <br/>
-2. 🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-3.mp4)
-
+1. 📺 [Watch MVP Demo Video](https://youtu.be/BixxAq3mtzI)   |  🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo_video_final.mp4)
+2. 💽 [Watch Installation Video](https://youtu.be/So588wc3HUQ)  | 🕹️ [Download Installation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so_installation_demo.mp4)
 ## Application Manuals
 
 ### Deployment Manual
@@ -206,6 +205,18 @@ The back-end of the Simplyonline web application is designed using GOLang, a pop
 <br/>
 6e. [Demo video-4 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
 
+### Sprint 7
+
+6a. 🎥 [Link to Deliverable 7 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
+<br />
+6b. [Download Deliverable 7 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/Demo-Sprint_6.mp4)
+<br />
+6c.[ View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pdf)
+<br />
+6d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br/>
+6e. [Demo video 📽️](https://youtu.be/BixxAq3mtzI)
+
 # Project Source code
 
 1. [Backend(server)](https://github.com/htmw/SimplyOnline/tree/main/backend)
@@ -216,11 +227,13 @@ The back-end of the Simplyonline web application is designed using GOLang, a pop
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Sprint-burndown-chart.pdf)
 2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
 
 ## Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/retrospective-5.pdf)
 2. [Sprint 6 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
+3. [Sprint 7 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
 
 ## Team Working Agreement
 
