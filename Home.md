@@ -219,9 +219,9 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 ### Sprint 7
 
-7a. 🎥 [Link to Deliverable 7 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
+7a. 🎥 [Link to Deliverable 7 Presentation Video on youtube](https://youtu.be/nxn-M9cyRX4)
 <br />
-7b. [Download Deliverable 7 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so-final-demo.mp4)
+7b. [Download Deliverable 7 Presentation Video](https://drive.google.com/file/d/19HwPMqbVJY4ZKJHar3ZZA4KYqQ2OTB30/view?usp=sharing)
 <br />
 7c.[ View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Final_presentation.pdf)
 <br />
