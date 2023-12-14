@@ -52,7 +52,7 @@ Interactive Elements: The interactive elements, such as buttons and links, are d
 
 ### Back-End Design
 
-The back-end of the Simplyonline web application is designed using GOLang, a popular framework for building scalable and performant applications. The back-end design includes the following components:
+The back-end of the Simplyonline web application is designed using NodeJS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
 
 
 * **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
@@ -207,15 +207,15 @@ The back-end of the Simplyonline web application is designed using GOLang, a pop
 
 ### Sprint 7
 
-6a. 🎥 [Link to Deliverable 7 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
+7a. 🎥 [Link to Deliverable 7 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
 <br />
-6b. [Download Deliverable 7 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/Demo-Sprint_6.mp4)
+7b. [Download Deliverable 7 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so-final-demo.mp4)
 <br />
-6c.[ View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pdf)
+7c.[ View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Final_presentation.pdf)
 <br />
-6d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+7d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Final_presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 <br/>
-6e. [Demo video 📽️](https://youtu.be/BixxAq3mtzI)
+7e. [Demo video 📽️](https://youtu.be/BixxAq3mtzI)
 
 # Project Source code
 
@@ -227,21 +227,21 @@ The back-end of the Simplyonline web application is designed using GOLang, a pop
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Sprint-burndown-chart.pdf)
 2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
-3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Burndown-chart_6.pdf)
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Burndown_chart.pdf)
 
 ## Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/retrospective-5.pdf)
 2. [Sprint 6 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
-3. [Sprint 7 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Retrospective_6.pdf)
+3. [Sprint 7 Retrospective](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Retrospective.pdf)
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.docx">Download Team Working Agreement as Word Document</a>
+🧾 [Team Working Agreement as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Team_agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ## Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Architecture-diagram.png) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/Sequence%20diagram.pdf">Sequence Diagram</a>
+📐 [Conceptual Architecture Diagram](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Architecture-diagram.png) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/Sequence%20diagram.pdf">Sequence Diagram</a>
 
 # Additional Project Artifacts
 
@@ -253,12 +253,12 @@ The back-end of the Simplyonline web application is designed using GOLang, a pop
 
 ## User Stories
 
-[User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_userstories_6..pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/userstories_sprint-6.xlsx">User Stories as Excel Document</a>
+🧾 [User Stories as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/userstories.pdf) | <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Userstories.xlsx">User Stories as Excel Document</a>
 
 ## Acceptance Criteria
 
-[Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/Acceptance_criteria.xlsx)
+🧾 [Acceptance criteria as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_acceptance_criteria.pdf) | [Acceptance criteria as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/Acceptance_criteria.xlsx)
 
 ## Application test cases
 
-[Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.xlsx)
+🧾 [Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.xlsx)
