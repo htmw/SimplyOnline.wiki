@@ -45,20 +45,32 @@ Backend is implemented using Node.js and database system we used is MySQL
 The front-end of the Simplyonline web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
 
-* 💻 **User Interface:** The user interface is designed to be intuitive and user-friendly, with clear and concise layouts and color schemes.
-* 🧭 **Navigation:** The navigation system is designed to provide easy access to all the features of the application, with clearly labeled menus and icons.
-* 🧾 **Forms and Input Fields:** The forms and input fields are designed to be easy to use, with clear instructions and error messages.
-Interactive Elements: The interactive elements, such as buttons and links, are designed to provide a responsive and smooth user experience.
+* 💻 **User Interface:** It's designed to be easy to use, with clear layouts and nice colors.
+
+* 🧭 **Navigation:** Easily find your way around with clear menus and icons.
+
+* 🧾 **Forms and Input Fields:** Simple and user-friendly, with clear instructions and error messages.
+
+* 🌐 **Interactive Elements:** Buttons and links respond quickly for a smooth experience.
+
 
 ### Back-End Design
 
-The back-end of the Simplyonline web application is designed using NodeJS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
+The behind-the-scenes of our web app uses NodeJS, known for making things scalable and efficient. Here's a peek:
+
+* 🌐 **RESTful API:** Makes sure our front-end and back-end talk seamlessly.
+
+* 🛢️ **Database Access:** Stores and retrieves data smoothly using MySQL.
+
+* 🚀 **Server:** Powered by Docker for efficiency, ensuring a solid foundation.
 
 
-* **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
-* **Database Access:** The back-end interacts with the MySQL database system to store and retrieve data.
-* **Server:** The server component of the back-end is implemented in docker, a high-performance containerization tool designed for building scalable and efficient applications.
+### User Interface
 
+<img src="https://github.com/htmw/SimplyOnline/blob/main/documents/signup.png" title="signup" border="1px"/>
+
+### Room Interface
+<img src="https://github.com/htmw/SimplyOnline/blob/main/documents/home.png" title="home" border="1px"/>
 
 ---
 
@@ -261,4 +273,4 @@ The back-end of the Simplyonline web application is designed using NodeJS, a pop
 
 ## Application test cases
 
-🧾 [Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/test-cases.xlsx)
+🧾 [Application test case as PDF format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/testcases.pdf) |[Application test case as Excel format](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/testcases.xlsx)
