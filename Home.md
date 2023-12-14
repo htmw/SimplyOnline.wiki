@@ -70,7 +70,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <img src="https://github.com/htmw/SimplyOnline/blob/main/documents/signup.png" title="signup" border="1px"/>
 
 ### Room Interface
-<img src="https://github.com/htmw/SimplyOnline/blob/main/documents/home.png" title="home" border="1px"/>
+<img src="https://github.com/htmw/SimplyOnline/blob/main/documents/home.png" title="home" height="280" width="240" border="1px"/>
 
 ---
 
