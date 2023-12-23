@@ -149,7 +149,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <br/>
 2e. [Prototype a link to Figma 🖥️](https://www.figma.com/file/nO4KTkm7PkXJapba92cO4A/Untitled?node-id=8-28&t=aZOrWoZCOdQcSvKS-0)
 <br/>
-2f. [Demo video-1 📽️](https://www.youtube.com/watch?v=nAsezZP9e08&ab_channel=AmarendraReddyNamburi)
+2f. [Demo video 📽️](https://www.youtube.com/watch?v=nAsezZP9e08&ab_channel=AmarendraReddyNamburi) || 🕹️[Download Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-2.mp4)
 
 ### Sprint 3
 
@@ -161,7 +161,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <br />
 3d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br/>
-3e. [Demo video-2 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi)
+3e. [Demo video 📽️](https://www.youtube.com/watch?v=jdLQVlg7gmE&ab_channel=AmarendraReddyNamburi) || 🕹️[Download Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-3.mp4)
 
 ### Sprint 4
 
@@ -173,7 +173,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <br />
 4d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Deliverable_4.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br/>
-4e. [Demo video-3 📽️](https://youtu.be/iP-q_YyqgfU)
+4e. [Demo video 📽️](https://youtu.be/iP-q_YyqgfU) || 🕹️[Download Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-4.mp4)
 
 ## Sprint Burndown Charts and Completed Tasks
 
@@ -206,7 +206,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <br />
 5d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 <br/>
-5e. [Demo video-3 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
+5e. [Demo video 📽️](https://youtu.be/K1VPWQ8vdjE) || 🕹️[Download Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-5.mp4)
 
 ### Sprint 6
 
@@ -218,7 +218,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <br />
 6d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 <br/>
-6e. [Demo video-4 📽️](https://drive.google.com/file/d/18qxmTAhLtkYi28EUtFNuIp8iUjpyuItP/view?usp=sharing)
+6e. [Demo video 📽️](https://youtu.be/-jqgzMSkbDM) || 🕹️[Download Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-6.mp4)
 
 ### Sprint 7
 
@@ -230,7 +230,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 <br />
 7d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Final_presentation.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 <br/>
-7e. [Demo video 📽️](https://youtu.be/BixxAq3mtzI)
+7e. [Demo video 📽️](https://youtu.be/BixxAq3mtzI) || 🕹️[Download Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-7.mp4)
 
 # Project Source code
 
