@@ -95,7 +95,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 ### Final MVP Demo
 
-1. 📺 [Watch MVP Demo Video](https://youtu.be/BixxAq3mtzI)   |  🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so-final-demo.mp4)
+1. 📺 [Watch MVP Demo Video](https://youtu.be/BixxAq3mtzI)   |  🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo-sprint-7.mp4)
 2. 💽 [Watch Installation Video](https://youtu.be/So588wc3HUQ)  | 🕹️ [Download Installation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so-installation-demo.mp4)
 ## Application Manuals
 
