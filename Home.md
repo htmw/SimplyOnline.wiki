@@ -95,8 +95,8 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 ### Final MVP Demo
 
-1. 📺 [Watch MVP Demo Video](https://youtu.be/BixxAq3mtzI)   |  🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/demo_video_final.mp4)
-2. 💽 [Watch Installation Video](https://youtu.be/So588wc3HUQ)  | 🕹️ [Download Installation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so_installation_demo.mp4)
+1. 📺 [Watch MVP Demo Video](https://youtu.be/BixxAq3mtzI)   |  🕹️ [Download MVP Demo Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so-final-demo.mp4)
+2. 💽 [Watch Installation Video](https://youtu.be/So588wc3HUQ)  | 🕹️ [Download Installation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/so-installation-demo.mp4)
 ## Application Manuals
 
 ### Deployment Manual
@@ -131,14 +131,17 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 1a. 🎥 [Link to Deliverable 1 Presentation Video on youtube](https://youtu.be/abwkJ2yXV1o)
 <br />
-1a.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pdf)
-<br /> 1b. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+1b. [Download Deliverable 1 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_1.mp4)
+<br />
+1c.[ View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pdf)
+<br /> 
+1d. <a id="raw-url" href="https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-1/SO_Deliverable_1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 ### Sprint 2
 
 2a. 🎥 [Link to Deliverable 2 Presentation Video on youtube](https://youtu.be/zvNtumpSOUA)
 <br />
-2b. [Download Deliverable 2 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtZxOgGMO9x9pcVCg?e=Wzjsa0)
+2b. [Download Deliverable 2 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_2.mp4)
 <br />
 2c.[ View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-2/SO_Deliverable_2.pdf)
 <br />
@@ -152,7 +155,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 3a. 🎥 [Link to Deliverable 3 Presentation Video on youtube](https://www.youtube.com/watch?v=FPVXnbLKrTE&ab_channel=AmarendraReddyNamburi)
 <br />
-3b. [Download Deliverable 3 Presentation Video](https://1drv.ms/v/s!AqlbOF-dhHM4kLtYYYWPb2WIFOiHwQ?e=keOab2)
+3b. [Download Deliverable 3 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_3.mp4)
 <br />
 3c.[ View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-3/SO_Deliverable_3.pdf)
 <br />
@@ -164,7 +167,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 4a. 🎥 [Link to Deliverable 4 Presentation Video on youtube](https://youtu.be/Qy7qREGduZk)
 <br />
-4b. [Download Deliverable 4 Presentation Video](https://drive.google.com/file/d/1rhZbiN39yLast8JhQ8YYSnB2v-L0v_aS/view?usp=sharing)
+4b. [Download Deliverable 4 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_4.mp4)
 <br />
 4c.[ View Deliverable 4 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-4/SO_Deliverable_4.pdf)
 <br />
@@ -197,7 +200,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 5a. 🎥 [Link to Deliverable 5 Presentation Video on youtube](https://youtu.be/IVoGxQiRyNI)
 <br />
-5b. [Download Deliverable 5 Presentation Video](https://drive.google.com/file/d/11BmbEAGPYCluwuiCB5OrTwISnc8Ots2t/view?usp=sharing)
+5b. [Download Deliverable 5 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_5.mp4)
 <br />
 5c.[ View Deliverable 5 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-5/SO_Deliverable_5.pdf)
 <br />
@@ -209,7 +212,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 6a. 🎥 [Link to Deliverable 6 Presentation Video on youtube](https://youtu.be/mOmj_98vTQo)
 <br />
-6b. [Download Deliverable 6 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/Demo-Sprint_6.mp4)
+6b. [Download Deliverable 6 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_6.mp4)
 <br />
 6c.[ View Deliverable 6 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-6/SO_Deliverable_6.pdf)
 <br />
@@ -221,7 +224,7 @@ The behind-the-scenes of our web app uses NodeJS, known for making things scalab
 
 7a. 🎥 [Link to Deliverable 7 Presentation Video on youtube](https://youtu.be/nxn-M9cyRX4)
 <br />
-7b. [Download Deliverable 7 Presentation Video](https://drive.google.com/file/d/19HwPMqbVJY4ZKJHar3ZZA4KYqQ2OTB30/view?usp=sharing)
+7b. [Download Deliverable 7 Presentation Video](https://github.com/htmw/SimplyOnline/blob/main/demo-videos/deliverable_7.mp4)
 <br />
 7c.[ View Deliverable 7 Presentation Slides as PDF](https://github.com/htmw/SimplyOnline/blob/main/documents/sprint-7/Final_presentation.pdf)
 <br />
